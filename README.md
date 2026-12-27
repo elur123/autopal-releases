@@ -11,6 +11,8 @@ documents), plans your project builds, and has an AI mechanic that runs on the
 phone itself. It's free, it works offline, and everything stays on your phone:
 no account, no ads, no tracking.
 
+**Website:** https://elur123.github.io/autopal-site/
+
 <p>
   <img src="screenshots/home.png" width="200" alt="Home: your vehicles, quick actions and what's coming up">
   <img src="screenshots/chat.png" width="200" alt="The AI mechanic's answer: likely causes, safe checks and how urgent it is">
